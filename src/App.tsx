@@ -18,6 +18,7 @@ import About from "./pages/About";
 import Login from "./pages/Login";
 import Admin from "./pages/Admin";
 import NotFound from "./pages/NotFound";
+import { Analytics } from "@vercel/analytics/react";
 
 const queryClient = new QueryClient();
 
@@ -47,6 +48,7 @@ const App = () => (
           </BrowserRouter>
         </SiteDataProvider>
       </AdminProvider>
+      <Analytics />
     </TooltipProvider>
   </QueryClientProvider>
 );
